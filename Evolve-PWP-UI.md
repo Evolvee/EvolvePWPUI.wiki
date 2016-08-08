@@ -1,3 +1,3 @@
-Evolve PWP UI - BETA
+Evolve PWP UI v2
 
-I will make full video overview when i release stable version of this UI.
+Full table of contents, tips and tutorials inside the folder.
